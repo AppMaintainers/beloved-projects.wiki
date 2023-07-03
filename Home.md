@@ -3,15 +3,15 @@
 * [ ] design (július 13-ig Attila elkészíti őket egy-egy sablonba)
   * [ ] listázások
   * [ ] formok
-  * [ ] toast
-  * [ ] header
+  * [ ] toast #58
+  * [x] header
   * [ ] login oldal / regisztrációs oldal
   * [ ] error oldalak
   * [ ] kezdőlap: projektek kompakt formában
   * [ ] projekt page oldal
 * [ ] kritikus szolgáltatások (accounts)
-  * [ ] projekthez tartozik
-  * [ ] a meglévő táblázat leképezése egy formba
+  * [x] projekthez tartozik
+  * [ ] a meglévő táblázat leképezése egy formba #61
   * [ ] a ki adhat hozzáférést kérdésre userek (shadow userek) legyenek kötve
   * [ ] ha csak egy valakinek van hozzáférése, akkor az is legyen userrel hivatkozva
 * [ ] linkek
