@@ -1,12 +1,12 @@
 ## MVP for BelovedProjects
 
-* [ ] design (július 13-ig Attila elkészíti őket egy-egy sablonba)
+* [x] design (július 13-ig Attila elkészíti őket egy-egy sablonba)
   * [x] listázások
-  * [ ] formok
+  * [x] formok
   * [x] toast
   * [x] header
-  * [ ] login oldal / regisztrációs oldal
-  * [ ] error oldalak
+  * [x] login oldal / regisztrációs oldal
+  * [x] error oldalak
   * [x] kezdőlap: projektek kompakt formában
   * [x] projekt page oldal
 * [ ] kritikus szolgáltatások (accounts)
