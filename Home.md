@@ -11,12 +11,12 @@
   * [x] projekt page oldal
 * [ ] kritikus szolgáltatások (accounts)
   * [x] projekthez tartozik
-  * [ ] a meglévő táblázat leképezése egy formba #61
+  * [x] a meglévő táblázat leképezése egy formba
   * [ ] a ki adhat hozzáférést kérdésre userek (shadow userek) legyenek kötve
   * [ ] ha csak egy valakinek van hozzáférése, akkor az is legyen userrel hivatkozva
-* [ ] linkek
-  * [ ] egy lista ami a projekthez tartozik
-  * [ ] csak egy név és egy url
+* [x] linkek
+  * [x] egy lista ami a projekthez tartozik
+  * [x] csak egy név és egy url
   * [ ] abc sorrendben listázva
 * [ ] user létrehozás, shadow user, listázás, szerkesztés, deaktiválás
   * [ ] név, email
@@ -25,8 +25,8 @@
   * [ ] shadow usereket készítünk mielőtt meghívjuk őket belépni
   * [ ] emailben kiküldött invitation
   * [ ] normál password bejelentkezés helyett magic link
-* [ ] projekt létrehozása, listázása, szerkesztése, törlése
-  * [ ] csak a nevét tartjuk meg, a többi oszlopot kitörölhetjük
+* [x] projekt létrehozása, listázása, szerkesztése, törlése
+  * [x] csak a nevét tartjuk meg, a többi oszlopot kitörölhetjük
 
 * [ ] szerepek
   * [ ] cégvezetés
@@ -40,5 +40,5 @@
     * [ ] minden mást tud, amit egy fejlesztő (normál felhasználó)
   * [ ] normál user (fejlesztők és ügyfelek)
     * [ ] csak a számára elérhető projekteket látja
-    * [ ] accountokat tudja kezelni a saját projektjein
-    * [ ] linkeket tudja kezelni a saját projektjein
+    * [x] accountokat tudja kezelni a saját projektjein
+    * [x] linkeket tudja kezelni a saját projektjein
