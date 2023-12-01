@@ -13,7 +13,7 @@
   * [x] projekthez tartozik
   * [x] a meglévő táblázat leképezése egy formba
   * [x] a ki adhat hozzáférést kérdésre userek (shadow userek) legyenek kötve
-  * [ ] ha csak egy valakinek van hozzáférése, akkor az is legyen userrel hivatkozva
+  * ~~ha csak egy valakinek van hozzáférése, akkor az is legyen userrel hivatkozva~~ a "Who manages the account?" tartalmazza a usert / usereket, nincs szükség további kapcsolatokra
 * [x] linkek
   * [x] egy lista ami a projekthez tartozik
   * [x] csak egy név és egy url
